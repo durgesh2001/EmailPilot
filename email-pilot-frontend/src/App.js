@@ -63,8 +63,8 @@ function App() {
       {/* Upper Navigation Header System Layout */}
       <header style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '16px 32px', backgroundColor: '#111827', borderBottom: '1px solid #1f2937' }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
-          <div style={{ backgroundColor: '#059669', color: '#ffffff', padding: '6px 12px', borderRadius: '8px', fontWeight: 'bold', fontSize: '14px' }}>AI</div>
-          <h1 style={{ margin: 0, fontSize: '18px', fontWeight: 600, letterSpacing: '-0.025em' }}>Communication Assistant Dashboard</h1>
+          <div style={{ backgroundColor: '#059669', color: '#ffffff', padding: '6px 12px', borderRadius: '8px', fontWeight: 'bold', fontSize: '14px' }}>Email Pilot</div>
+          <h1 style={{ margin: 0, fontSize: '18px', fontWeight: 600, letterSpacing: '-0.025em' }}>Dashboard</h1>
         </div>
         <button onClick={refreshSystemDashboardData} style={{ display: 'flex', alignItems: 'center', gap: '8px', backgroundColor: '#1f2937', border: '1px solid #374151', color: '#f3f4f6', padding: '8px 16px', borderRadius: '6px', cursor: 'pointer', fontWeight: 500, fontSize: '13px' }}>
           <RefreshCw size={14} style={{ transform: isSyncing ? 'rotate(360deg)' : 'none', transition: 'transform 1s ease' }} /> Refresh Workspace

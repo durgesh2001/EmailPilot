@@ -7,7 +7,7 @@
 *.env.txt
 
 # Allow template files so team members know what variables are needed
-!.env.example
+!.env.example+
 
 # ==========================================
 # Local Logs & Target Folders
