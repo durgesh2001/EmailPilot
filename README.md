@@ -31,3 +31,10 @@
    ├── Priority Queue List                            (Urgency Priority Sorting)
    ├── Extracted Metadata View
    └── Live Draft Editor
+```
+
+## 🌟 Dashboard Preview
+<img width="1337" height="612" alt="image" src="https://github.com/user-attachments/assets/9271b259-9453-4f26-be0e-1a39f0ff5226" />
+
+## 🌟 AI Reply Preview
+<img width="817" height="542" alt="image" src="https://github.com/user-attachments/assets/5527506f-218d-4ee5-879c-60c5971d1b13" />
